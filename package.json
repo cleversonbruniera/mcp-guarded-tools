@@ -1,2 +1,2 @@
-{ "name": "mcp-guarded-tools", "version": "1.0.0", "type": "module", "license": "MIT",
+{ "name": "mcp-guarded-tools", "version": "1.0.0", "type": "module", "license": "UNLICENSED",
   "scripts": { "test": "node --test test/guarded.test.mjs" } }

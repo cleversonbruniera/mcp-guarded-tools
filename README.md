@@ -35,4 +35,4 @@ It is an **intent-integrity gate**: it stops replays and payload drift, and it m
 - `sql/confirm_tokens.sql` the claim table for PostgreSQL
 - `test/guarded.test.mjs` the behavior above, as tests
 
-License: MIT.
+License: All rights reserved. Published to read and evaluate; see LICENSE.
